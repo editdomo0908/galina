@@ -108,7 +108,7 @@ p {
 }
 
 .button-primary {
-  color: #304b3d;
+  color: #3c4d3c;
   background: #f4d68c;
 }
 
@@ -126,7 +126,7 @@ p {
 }
 
 .text-link:hover {
-  color: #304b3d;
+  color: #3c4d3c;
 }
 
 /* Keyboard navigation and reduced motion */
@@ -373,7 +373,7 @@ html {
 }
 /* Introduction and sunlit garden photograph on the right. */
 .hero {
-  background: #304b3d;
+  background: #3c4d3c;
 }
 
 .hero-grid {
@@ -744,7 +744,7 @@ html {
 
 .homeopathy-copy > h3 {
   margin: 2.3rem 0 1.1rem;
-  color: #304b3d;
+  color: #3c4d3c;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(1.45rem, 2.4vw, 1.95rem);
   font-weight: 400;
@@ -768,7 +768,7 @@ html {
   margin: 2.3rem 0;
   padding: 0.55rem 0 0.55rem 1.3rem;
   border-left: 4px solid #c99d4e;
-  color: #304b3d;
+  color: #3c4d3c;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.3rem;
   font-style: italic;
@@ -876,7 +876,7 @@ html {
 .site-footer {
   padding-block: 2rem;
   color: #fffdf7;
-  background: #304b3d;
+  background: #3c4d3c;
 }
 
 .footer-inner {
