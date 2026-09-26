@@ -1,0 +1,203 @@
+@use "variables" as v;
+
+/* Introduction and sunlit garden photograph on the right. */
+.hero {
+  background: v.$forest;
+}
+.hero-grid {
+  display: grid;
+  width: 100%;
+  max-width: none;
+  grid-template-columns: 1fr 1fr;
+  min-height: 590px;
+}
+.hero-copy {
+  align-self: center;
+  justify-self: end;
+  width: 100%;
+  max-width: 590px;
+  padding: 3rem 3rem 3rem 1.25rem;
+}
+.hero-copy .eyebrow {
+  color: v.$gold-bright;
+}
+.hero h1 {
+  max-width: 670px;
+  margin: 1rem 0;
+  color: v.$white;
+  font-size: clamp(2.5rem, 4.3vw, 4.35rem);
+  overflow-wrap: break-word;
+}
+.hero-intro {
+  max-width: 540px;
+  color: #e4ede0;
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+.hero-quote {
+  max-width: 500px;
+  margin: 1.5rem 0 0;
+  padding-left: 1.15rem;
+  border-left: 3px solid v.$gold-bright;
+  color: #f6e4bd;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+.hero-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+.hero-choice {
+  position: relative;
+  display: flex;
+  min-height: 145px;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1.2rem 2.3rem 1.2rem 1.2rem;
+  border: 1px solid #cadabe;
+  border-top: 4px solid v.$leaf;
+  background: v.$sage-panel;
+  text-decoration: none;
+  transition:
+    background 220ms ease,
+    border-color 220ms ease,
+    transform 220ms ease;
+}
+.hero-choice:hover {
+  border-color: v.$accent;
+  background: v.$white;
+  transform: translateY(-4px);
+}
+/* The two choices echo foliage and warm sunlight in the garden photograph. */
+.hero-choice--homeopathy {
+  border-color: #e0cd9e;
+  border-top-color: v.$gold;
+  background: v.$gold-light;
+}
+.hero-choice-label {
+  color: v.$accent;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.hero-choice strong {
+  margin-top: 0.4rem;
+  color: v.$leaf;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 400;
+}
+.hero-choice > span:nth-child(3) {
+  color: v.$muted;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.hero-choice-arrow {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: v.$leaf;
+}
+.hero-choice--homeopathy .hero-choice-arrow {
+  color: #795827;
+}
+
+/* Appointment card: clearly separated from the introduction. */
+.hero-contact {
+  padding-block: 2.5rem;
+  background: v.$sand;
+}
+.appointment-card {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-top: 5px solid v.$gold;
+  background: v.$white;
+  box-shadow: 0 14px 40px rgb(47 48 41 / 9%);
+}
+.appointment-card h2 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1.9rem, 3vw, 2.8rem);
+}
+.appointment-card p {
+  margin-bottom: 0.4rem;
+}
+.appointment-heading > p:last-child {
+  color: v.$muted;
+}
+.appointment-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem 1.5rem;
+}
+.appointment-details p {
+  display: flex;
+  flex-direction: column;
+  color: v.$muted;
+}
+.appointment-details strong {
+  color: v.$ink;
+}
+.appointment-details .button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+/* Image fills the right side without affecting the text column. */
+.hero-image-wrap {
+  min-height: 590px;
+  overflow: hidden;
+}
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Stack text and image on smaller screens. */
+@media (max-width: 850px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .hero-copy {
+    max-width: 690px;
+    justify-self: center;
+    padding: 3.5rem 1.25rem;
+  }
+  .hero-image-wrap {
+    height: 320px;
+    min-height: 0;
+  }
+  .appointment-card {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 580px) {
+  .hero-choices {
+    grid-template-columns: 1fr;
+  }
+  .hero-choice {
+    min-height: 0;
+  }
+  .hero-copy {
+    padding-block: 3rem;
+  }
+  .hero-image-wrap {
+    height: 210px;
+  }
+  .appointment-details {
+    grid-template-columns: 1fr;
+  }
+  .appointment-details .button {
+    grid-column: 1;
+  }
+}

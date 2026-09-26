@@ -1,0 +1,108 @@
+@use "variables" as v;
+
+/* The practice introduction and its illustrative photograph */
+.dermatology {
+  background: v.$dermatology-bg;
+}
+.dermatology-intro {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: center;
+  margin-bottom: 1.6rem;
+}
+.dermatology-intro .section-photo-wrap {
+  width: 100%;
+  max-width: 470px;
+  justify-self: end;
+}
+.dermatology-intro .section-photo {
+  height: 250px;
+  aspect-ratio: auto;
+}
+.approach-copy {
+  color: v.$muted;
+  line-height: 1.75;
+}
+.section-photo-wrap {
+  overflow: hidden;
+  background: v.$cream;
+}
+.section-photo {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition: transform 700ms ease;
+}
+.section-photo-wrap:hover .section-photo {
+  transform: scale(1.035);
+}
+
+/* Condition cards */
+.section-heading {
+  max-width: 620px;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 3px solid v.$leaf;
+}
+.section-heading h3 {
+  margin-bottom: 0.65rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 2vw, 1.8rem);
+  font-weight: 400;
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.service {
+  padding: 1.15rem 1.3rem;
+  border: 1px solid v.$line;
+  border-top: 3px solid v.$leaf;
+  background: v.$white;
+}
+.service h4 {
+  margin-top: 0;
+  margin-bottom: 0.45rem;
+  font-size: 1.12rem;
+  line-height: 1.3;
+}
+.dermatology-closing {
+  max-width: 900px;
+  margin: 2rem 0 0;
+  color: v.$muted;
+  line-height: 1.75;
+}
+
+/* Three columns become two, then one */
+@media (max-width: 900px) {
+  .dermatology-intro {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .dermatology-intro .section-photo-wrap {
+    justify-self: start;
+  }
+  .services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 580px) {
+  .services {
+    grid-template-columns: 1fr;
+  }
+  .service {
+    min-height: 0;
+  }
+  .dermatology-intro .section-photo-wrap {
+    max-width: 100%;
+  }
+  .dermatology-intro .section-photo {
+    height: 180px;
+  }
+  .section-photo {
+    height: 220px;
+    aspect-ratio: auto;
+  }
+}

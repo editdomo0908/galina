@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Dr. Riszkulova Galina bőrgyógyász szakorvos magánrendelése Veszprémben. Vizsgálat előzetes telefonos bejelentkezéssel."
+    />
+    <title>Dr. Riszkulova Galina | Bőrgyógyász | Homeopata orvos </title>
+    <link rel="alternate" hreflang="hu" href="index.html" />
+    <link rel="alternate" hreflang="en" href="en/index.html" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Ugrás a tartalomra</a>
+    <!-- Site header: brand, navigation, and language switch -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Dr. Riszkulova Galina, vissza az oldal tetejére">
+          <span class="brand-mark" aria-hidden="true">RG</span>
+          <span class="brand-text">
+            Dr. Riszkulova Galina
+            <small>Bőrgyógyász | Homeopata orvos </small>
+          </span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Menü megnyitása"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          data-open-label="Menü megnyitása"
+          data-close-label="Menü bezárása"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="primary-nav" aria-label="Fő navigáció">
+          <a href="#borgyogyaszat">Bőrgyógyászat</a>
+          <a href="#homeopatia">Homeopátia</a>
+          <a href="#bemutatkozas">Bemutatkozás</a>
+          <a class="nav-contact" href="#rendeles">Rendelés</a>
+        </nav>
+        <div class="language-switch" aria-label="Nyelvválasztás">
+          <span aria-current="page" lang="hu">HU</span>
+          <span aria-hidden="true">/</span>
+          <a href="en/index.html" lang="en" hreflang="en">EN</a>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <!-- Hero: introduction and appointment button -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Bőrgyógyászati és homeopátiás magánrendelés · Veszprém</p>
+            <h1 id="hero-title">Dr. Riszkulova Galina</h1>
+            <p class="hero-intro">
+              Bőrgyógyász szakorvos és diplomás homeopata.
+            <blockquote class="hero-quote">„Merj tapasztalni és merd megismerni magad!”</blockquote>
+            <div class="hero-choices" aria-label="Bőrgyógyászat / Homeopátia">
+              <a class="hero-choice" href="#borgyogyaszat">
+                <span class="hero-choice-label">Orvosi vizsgálat</span>
+                <strong>Bőrgyógyászat</strong>
+                <span>Bőrtünetek, anyajegyek és dermatoszkópos vizsgálat</span>
+                <span class="hero-choice-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="hero-choice" href="#homeopatia">
+                <span class="hero-choice-label">Konzultáció</span>
+                <strong>Homeopátia</strong>
+                <span>A módszer háttere és a konzultáció szemlélete</span>
+                <span class="hero-choice-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <div class="hero-image-wrap">
+            <img
+              class="hero-image"
+              src="assets/images/consultation-room-classic-chair.jpg"
+              alt="Meleg fényű konzultációs szoba klasszikus fotellel, színes szőnyeggel, mintás párnával és teával"
+              width="1536"
+              height="1024"
+            />
+          </div>
+        </div>
+        <!-- Appointments: prominent card before the main sections. -->
+        <div class="hero-contact" id="rendeles">
+          <div class="container appointment-card">
+            <div class="appointment-heading">
+              <p class="eyebrow">Rendelés · Veszprém</p>
+              <h2>Időpont egyeztetése</h2>
+              <p>A rendelésre előzetes telefonos bejelentkezés szükséges.</p>
+            </div>
+            <div class="appointment-details">
+              <p>
+                <strong>Helyszín</strong>
+                <span>8200 Veszprém, Budapest út 55.</span>
+              </p>
+              <p>
+                <strong>Rendelési idő</strong>
+                <span>Szerda 14:00–17:00</span>
+              </p>
+              <a class="button button-primary" href="tel:+36703884311">
+                Hívás: +36 70 388 4311
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Dermatology: practice approach, photograph, and conditions -->
+      <section class="section dermatology" id="borgyogyaszat" aria-labelledby="dermatology-title">
+        <div class="container">
+          <div class="dermatology-intro">
+            <div class="dermatology-intro-copy">
+              <div>
+                <p class="eyebrow">Bőrgyógyászat</p>
+                <h2 id="dermatology-title">A bőr többet mutat a felszínnél.</h2>
+              </div>
+              <div class="approach-copy">
+                <p>
+               A bőrünk sokkal több, mint egy egyszerű kültakaró: egy rendkívül intelligens immunológiai szerv, amely összeköt minket a külvilággal. Minden, ami bennünk zajlik, nyomot hagyhat rajta. Éppen ezért a bőrelváltozások elemzése kulcsfontosságú, hiszen a bőr üzeneteiből a szervezet egészének állapotára és az esetleges belső megbetegedésekre is fény derülhet.<p>
+               Bőrgyógyászként a pontos diagnózishoz speciális dermatoszkópot használok, a sikeres gyógyulás alapjának pedig a részletes, figyelmes megbeszélést tartom. Célom a betegségek gyökerének feltárása, így a klasszikus orvosi terápiákat igény szerint természetes, homeopátiás módszerekkel kiegészítve választjuk ki az Önnek legmegfelelőbb kezelést. </p>
+              </div>
+              <div class="section-heading">
+                <h3 id="services-title">Milyen panaszokkal fordulhat hozzám?</h3>
+                <p>
+                  A felsorolás tájékoztató jellegű. A szükséges vizsgálatról és ellátásról személyes
+                  konzultáció során lehet dönteni.
+                </p>
+              </div>
+            </div>
+            <div class="section-photo-wrap">
+              <img
+                class="section-photo"
+                src="assets/images/dermatology-consultation.jpg"
+                alt="Dermatoszkóp és jegyzetfüzet természetes fényben, szemléltető kép"
+                width="1536"
+                height="1024"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div class="services">
+            <article class="service">
+              <h4>Fertőző bőrbetegségek</h4>
+              <p>Vírusos, bakteriális és gombás eredetű gyulladások és bőrtünetek.</p>
+            </article>
+            <article class="service">
+              <h4>Allergiás bőrbetegségek</h4>
+              <p>Ekcéma, kontakt dermatitisz, csalánkiütés és atópiás dermatitisz.</p>
+            </article>
+            <article class="service">
+              <h4>Anyajegyek és bőrdaganatok</h4>
+              <p>Anyajegyek vizsgálata, bőrdaganatok szűrése és dermatoszkópos ellenőrzés.</p>
+            </article>
+            <article class="service">
+              <h4>Haj- és körömbetegségek</h4>
+              <p>A haj és a köröm különböző rendellenességeinek kivizsgálása.</p>
+            </article>
+            <article class="service">
+              <h4>Autoimmun bőrbetegségek</h4>
+              <p>Ide tartozhat például a scleroderma és a lupus erythematosus.</p>
+            </article>
+            <article class="service">
+              <h4>Pikkelysömör</h4>
+              <p>Psoriasis és az ebbe a betegségcsoportba tartozó egyéb bőrtünetek.</p>
+            </article>
+            <article class="service">
+              <h4>Éreredetű bőrbetegségek</h4>
+              <p>Lábszárfekély, nyiroködéma és más keringési eredetű bőrtünetek.</p>
+            </article>
+            <article class="service">
+              <h4>Kozmetológiai panaszok</h4>
+              <p>Akné, rosacea, seborrhoeás bőrelváltozások és kapcsolódó kérdések.</p>
+            </article>
+            <article class="service">
+              <h4>Nemi úton terjedő betegségek</h4>
+              <p>
+                Nemi gyógyászati panaszok vizsgálata és szükség esetén további ellátás javaslata.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Homeopathy: consultation, method, and illustration -->
+      <section class="section homeopathy" id="homeopatia" aria-labelledby="homeopathy-title">
+        <div class="container homeopathy-grid">
+          <div>
+            <p class="eyebrow">Kiegészítő konzultáció</p>
+            <h2 id="homeopathy-title">Homeopátia</h2>
+            <div class="section-photo-wrap homeopathy-photo-wrap">
+              <img
+                class="section-photo"
+                src="assets/images/homeopathy-consultation.jpg"
+                alt="Növényág, borostyánszínű üvegcsék és cukorgolyók, szemléltető kép"
+                width="1536"
+                height="1024"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div class="homeopathy-copy">
+            <h3>Miért fordultam a homeopátia felé?</h3>
+            <p>
+              Orvosként nem voltam teljesen elégedett azzal, amit az akadémikus orvoslás önmagában
+              kínált, és a páciensek panaszait tágabb összefüggésben is szerettem volna megismerni.
+              Így kezdtem el tanulni a homeopátiát: elvégeztem az MHOE képzését, és több mint húsz
+              éve foglalkozom a módszerrel. A konzultáción az egészségi előzményekről, a
+              körülményekről és a páciens kérdéseiről is beszélgetünk.
+            </p>
+            <h3>Honnan ered, és milyen készítményeket használ?</h3>
+            <p>
+             Egy német orvos Samuel Hannemann (1755-1843) alkotta meg ezt a gyógymódot, amely különböző hígítású, potenciált természetes eredetű szerekkel gyógyít.
+A homeopátiás gyógyszerek homeopátiás őstinktúrával átitatott kisméretű cukorgolyócskák (globuli). A hatóanyagok bármilyen anyagból készülhetnek: pl. növények, ásványok, állatok – ezek a főbb szercsoportok. (Ráadásul kellemes édes ízűek, amelyek a gyerekek kedvencei lesznek.)
+            </p>
+            <h3>Mit jelent a holisztikus szemlélet?</h3>
+            <p>
+             A homeopátia lényege nem a betegség tüneteinek gyógyításában, hanem az ember gyógyításában rejlik.
+             A betegség a megbillent egyensúlynak (homeosztázistól való eltérés) a következménye.
+Az egészség teljességet jelent, ha valami hiányzik vagy több van valamiből, akkor sérül a harmonikus működés a szervezetben.
+A betegség kialakulásában külső és belső hatások, öröklött hajlamok is fontos szerepet játszanak. <br> <br>
+A homeopátiás gyógyítás olyan út, ahol homeopátiás gyógyszerrel segítünk saját szervezetünknek a probléma megtalálásában és kezelésében, ez a "kis lökés", amit ad a homeopátiás
+szer beindít olyan öngyógyító erőket a szervezetben, amelyek leküzdik a helytelenül működő folyamatokat.
+         </p>
+            <blockquote class="homeopathy-quote">
+              „A természet részei vagyunk. A nagyvilágnak kis részei vagyunk.”
+            </blockquote>
+            <p>
+A természeti holisztikus törvények betartásával és segítségével tudunk meggyógyulni, ezért olyan betegségeket is képes
+gyógyítani a homeopátia, amelyeket a hagyományos akadémiai orvoslás nem.
+Nem a következményeket gyógyítja, hanem a valódi betegségeket kiváltó okokat. <br> <br>
+Ha teljes gyógyulást szeretne elérni, válassza ezt a
+csodás kíméletes holisztikus gyógymódot!
+            </p>
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- About: professional background -->
+      <section class="section about" id="bemutatkozas" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-panel" aria-hidden="true">
+            <span class="about-initial">R.</span>
+            <span class="about-panel-label">Szakmai út</span>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">Bemutatkozás</p>
+            <h2 id="about-title">Dr. Riszkulova Galina</h2>
+            <p>
+              Kirgizisztánban születtem. 1986-ban summa cum laude végeztem az orvosi egyetemen, majd
+              Moszkvában, az Onkológiai Tudományos Központban onkológiai szakképesítést szereztem.
+              Tudományos munkát írtam a generalizált hormonfüggő emlőrák kezeléséről.
+            </p>
+            <p>
+              Magyarországon kilenc évig dolgoztam az ÁNTSZ mikrobiológiai laboratóriumában.
+              Szakirányú képesítésem megszerzése után a labor vezetője lettem. Ezután visszatértem a
+              betegellátáshoz a veszprémi kórház bőrgyógyászati osztályán, ahol bőrgyógyászati
+              szakképesítést szereztem, és mintegy húsz évig dolgoztam adjunktusként.
+            </p>
+            <p>
+              A kórházi munka mellett magánrendelésemen is fogadtam pácienseket. Jelenleg kizárólag
+              magánrendelésen dolgozom bőrgyógyász szakorvosként és diplomás homeopataként.
+            </p>
+            <!-- Qualifications are part of the biography. -->
+            <div class="qualifications">
+              <h3>Képzettségek és szakvizsgák</h3>
+              <ol class="education-list">
+                <li class="education-item">
+                  <span class="education-year">1986</span>
+                  <div>
+                    <h3>Orvosi diploma</h3>
+                    <p>Az orvosi egyetemet summa cum laude minősítéssel végeztem el.</p>
+                  </div>
+                </li>
+                <li class="education-item">
+                  <span class="education-year">Moszkva</span>
+                  <div>
+                    <h3>Onkológiai szakképesítés</h3>
+                    <p>
+                      Az Onkológiai Tudományos Központban szereztem; tudományos munkám a
+                      generalizált hormonfüggő emlőrák kezeléséről szólt.
+                    </p>
+                  </div>
+                </li>
+                <li class="education-item">
+                  <span class="education-year">Magyarország</span>
+                  <div>
+                    <h3>Közegészségügy és mikrobiológia</h3>
+                    <p>
+                      Szakvizsga közegészségügyi–járványügyi laboratóriumi vizsgálatokból és
+                      mikrobiológiából.
+                    </p>
+                  </div>
+                </li>
+                <li class="education-item">
+                  <span class="education-year">Veszprém</span>
+                  <div>
+                    <h3>Bőrgyógyászat, kozmetológia, nemi betegségek</h3>
+                    <p>A veszprémi kórház bőrgyógyászati osztályán szerzett szakképesítés.</p>
+                  </div>
+                </li>
+                <li class="education-item">
+                  <span class="education-year">2008</span>
+                  <div>
+                    <h3>Homeopátiás képzés és diploma</h3>
+                    <p>Elvégeztem az MHOE képzését, és ECH homeopátiás diplomát szereztem.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer: urgent-care reminder -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>
+          ©
+          <span id="year">2026</span>
+          Dr. Riszkulova Galina
+        </span>
+        <span>
+          Sürgős panasz esetén kérjen azonnali orvosi segítséget; ez az oldal nem helyettesíti a
+          személyes vizsgálatot.
+        </span>
+      </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

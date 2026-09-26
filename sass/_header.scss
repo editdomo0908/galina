@@ -1,0 +1,226 @@
+@use "variables" as v;
+
+/* Site identity and main navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: v.$white;
+  border-bottom: 1px solid v.$line;
+}
+
+/* Leave room for the sticky header when a section link is followed. */
+html {
+  scroll-padding-top: 105px;
+}
+
+/* Laptop and desktop header height. */
+@media (min-width: 761px) {
+  html {
+    scroll-padding-top: 110px;
+  }
+}
+
+/* The navigation wraps to a second line at this width. */
+@media (min-width: 761px) and (max-width: 1040px) {
+  html {
+    scroll-padding-top: 155px;
+  }
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.4rem;
+  min-height: 92px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  text-decoration: none;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid v.$gold;
+  border-radius: 50%;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.brand-text small {
+  display: block;
+  margin-top: 0.32rem;
+  color: v.$muted;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+}
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.7rem, 1.5vw, 1.8rem);
+}
+.site-nav a {
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.site-nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+.site-nav .nav-contact {
+  padding: 0.65rem 1rem;
+  border: 1px solid v.$leaf;
+  border-radius: 4px;
+}
+
+/* The button is hidden when the full navigation fits */
+.menu-toggle {
+  display: none;
+}
+
+/* Language links shared by the Hungarian and English pages */
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.language-switch a {
+  color: v.$muted;
+  text-underline-offset: 0.25em;
+}
+.language-switch [aria-current="page"] {
+  color: v.$leaf;
+}
+
+/* On narrower screens the navigation moves below the brand */
+@media (max-width: 1040px) {
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-block: 1rem;
+  }
+  .site-nav {
+    order: 3;
+    width: 100%;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-block: 0.7rem 0.15rem;
+    white-space: nowrap;
+  }
+  .site-nav a {
+    flex: none;
+    font-size: 0.88rem;
+  }
+}
+
+/* Mobile: a single hamburger button reveals the navigation */
+@media (max-width: 760px) {
+  .header-inner {
+    gap: 0.75rem;
+  }
+  .brand {
+    flex: 1 1 160px;
+    font-size: 1rem;
+    white-space: normal;
+  }
+  .brand-mark {
+    flex: none;
+  }
+  .language-switch {
+    order: 2;
+  }
+  .menu-toggle {
+    display: flex;
+    order: 1;
+    flex: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid v.$leaf;
+    border-radius: 4px;
+    background: v.$white;
+    cursor: pointer;
+    transition:
+      background 220ms ease,
+      border-color 220ms ease;
+  }
+  .menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: v.$leaf;
+    transform-origin: center;
+    transition:
+      transform 260ms ease,
+      opacity 180ms ease;
+  }
+  .menu-toggle[aria-expanded="true"] {
+    background: v.$cream;
+  }
+  .menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0.3);
+  }
+  .menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+  .site-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    padding-block: 0;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    white-space: normal;
+    transition:
+      max-height 280ms ease,
+      opacity 220ms ease,
+      visibility 280ms ease,
+      padding 280ms ease;
+  }
+  .site-nav.is-open {
+    max-height: 330px;
+    padding-block: 0.5rem;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  .site-nav a {
+    padding: 0.7rem 0.2rem;
+  }
+  .site-nav .nav-contact {
+    align-self: flex-start;
+    padding: 0.65rem 1rem;
+  }
+}
+
+/* Keep the icon and panel instant for visitors who disable motion. */
+@media (prefers-reduced-motion: reduce) {
+  .menu-toggle,
+  .menu-toggle span,
+  .site-nav {
+    transition: none;
+  }
+}

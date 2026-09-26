@@ -1,0 +1,11 @@
+/* Main Sass entry point.
+   The browser loads assets/css/style.css, compiled from this file.
+   Keep shared styles first, then sections in page order. */
+@use "base";
+@use "header";
+@use "hero";
+@use "dermatology";
+@use "homeopathy";
+@use "about";
+@use "footer";
+@use "animations";

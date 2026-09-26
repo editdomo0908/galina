@@ -1,0 +1,22 @@
+@use "variables" as v;
+
+/* Footer and small-screen layout */
+.site-footer {
+  padding-block: 2rem;
+  color: v.$white;
+  background: v.$forest;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem 3rem;
+  font-size: 0.85rem;
+}
+.footer-inner span:last-child {
+  max-width: 500px;
+}
+@media (max-width: 760px) {
+  .footer-inner {
+    flex-direction: column;
+  }
+}
