@@ -3,8 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "build": "sass sass/style.scss assets/css/style.css --no-source-map",
-    "watch": "sass --watch sass/style.scss:assets/css/style.css --no-source-map"
+   "compile:sass": "sass --watch sass:assets/css"
   },
   "devDependencies": {
     "sass": "^1.105.0"
