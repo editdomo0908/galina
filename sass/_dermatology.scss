@@ -19,6 +19,8 @@
 .dermatology-intro .section-photo {
   height: 250px;
   aspect-ratio: auto;
+  /* The dermatoscope sits below the centre of the photograph. */
+  object-position: 55% 66%;
 }
 .approach-copy {
   color: v.$muted;
@@ -30,6 +32,8 @@
 }
 .section-photo {
   width: 100%;
+  /* Override the HTML height so the full photograph keeps its proportions. */
+  height: auto;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   transition: transform 700ms ease;

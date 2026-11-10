@@ -1,7 +1,7 @@
 /* Main Sass entry point.
    The browser loads assets/css/style.css, compiled from this file.
    Keep shared styles first, then sections in page order. */
-/* Garden greens, warm ivory, and honey-colored sunlight.
+/* Light sage greens, warm ivory, and honey-colored sunlight.
    Change these values to recolor the site from one place. */
 /* Reset and page defaults */
 * {
@@ -25,6 +25,11 @@ img {
   max-width: 100%;
 }
 
+.hero-image-wrap,
+.section-photo-wrap {
+  border: 6px solid #fffdf7;
+}
+
 a {
   color: inherit;
 }
@@ -35,7 +40,7 @@ input {
 }
 
 :focus-visible {
-  outline: 3px solid #355b43;
+  outline: 3px solid #41643f;
   outline-offset: 3px;
 }
 
@@ -87,7 +92,7 @@ p {
 }
 
 .eyebrow {
-  color: #355b43;
+  color: #41643f;
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -108,7 +113,7 @@ p {
 }
 
 .button-primary {
-  color: #3c4d3c;
+  color: #2e3a31;
   background: #f4d68c;
 }
 
@@ -120,13 +125,13 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  color: #4c7044;
+  color: #56754a;
   font-weight: 700;
   text-underline-offset: 0.32em;
 }
 
 .text-link:hover {
-  color: #3c4d3c;
+  color: #405a3e;
 }
 
 /* Keyboard navigation and reduced motion */
@@ -137,7 +142,7 @@ p {
   z-index: 10;
   padding: 0.5rem 1rem;
   color: #fffdf7;
-  background: #4c7044;
+  background: #56754a;
 }
 
 .skip-link:focus {
@@ -155,7 +160,7 @@ p {
   top: 0;
   z-index: 20;
   background: #fffdf7;
-  border-bottom: 1px solid #d8decf;
+  border-bottom: 1px solid #d8e2d0;
 }
 
 /* Leave room for the sticky header when a section link is followed. */
@@ -221,8 +226,9 @@ html {
 }
 
 .site-nav a {
+  color: #405a3e;
   font-size: 0.94rem;
-  font-weight: 600;
+  font-weight: 500;
   text-decoration: none;
 }
 
@@ -233,8 +239,18 @@ html {
 
 .site-nav .nav-contact {
   padding: 0.65rem 1rem;
-  border: 1px solid #4c7044;
+  border: 1px solid #405a3e;
   border-radius: 4px;
+  color: #fffdf7;
+  background: #405a3e;
+  font-weight: 600;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.site-nav .nav-contact:hover {
+  border-color: #334b32;
+  background: #334b32;
+  text-decoration: none;
 }
 
 /* The button is hidden when the full navigation fits */
@@ -258,7 +274,7 @@ html {
 }
 
 .language-switch [aria-current=page] {
-  color: #4c7044;
+  color: #56754a;
 }
 
 /* On narrower screens the navigation moves below the brand */
@@ -307,7 +323,7 @@ html {
     width: 44px;
     height: 44px;
     padding: 10px;
-    border: 1px solid #4c7044;
+    border: 1px solid #56754a;
     border-radius: 4px;
     background: #fffdf7;
     cursor: pointer;
@@ -317,12 +333,12 @@ html {
     display: block;
     width: 100%;
     height: 2px;
-    background: #4c7044;
+    background: #56754a;
     transform-origin: center;
     transition: transform 260ms ease, opacity 180ms ease;
   }
   .menu-toggle[aria-expanded=true] {
-    background: #fbf7ed;
+    background: #f4f7ee;
   }
   .menu-toggle[aria-expanded=true] span:first-child {
     transform: translateY(7px) rotate(45deg);
@@ -373,7 +389,7 @@ html {
 }
 /* Introduction and sunlit garden photograph on the right. */
 .hero {
-  background: #3c4d3c;
+  background: #dce8d3;
 }
 
 .hero-grid {
@@ -393,20 +409,20 @@ html {
 }
 
 .hero-copy .eyebrow {
-  color: #f4d68c;
+  color: #71513c;
 }
 
 .hero h1 {
   max-width: 670px;
   margin: 1rem 0;
-  color: #fffdf7;
+  color: #3d322c;
   font-size: clamp(3rem, 3vw, 3rem);
   overflow-wrap: break-word;
 }
 
 .hero-intro {
   max-width: 540px;
-  color: #e4ede0;
+  color: #3d322c;
   font-size: 1.12rem;
   line-height: 1.7;
 }
@@ -416,7 +432,7 @@ html {
   margin: 1.5rem 0 0;
   padding-left: 1.15rem;
   border-left: 3px solid #f4d68c;
-  color: #f6e4bd;
+  color: #71513c;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.35rem;
   font-style: italic;
@@ -438,14 +454,14 @@ html {
   gap: 0.3rem;
   padding: 1.2rem 2.3rem 1.2rem 1.2rem;
   border: 1px solid #cadabe;
-  border-top: 4px solid #4c7044;
-  background: #e5eddc;
+  border-top: 4px solid #56754a;
+  background: #eef4e8;
   text-decoration: none;
   transition: background 220ms ease, border-color 220ms ease, transform 220ms ease;
 }
 
 .hero-choice:hover {
-  border-color: #355b43;
+  border-color: #41643f;
   background: #fffdf7;
   transform: translateY(-4px);
 }
@@ -458,7 +474,7 @@ html {
 }
 
 .hero-choice-label {
-  color: #355b43;
+  color: #71513c;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -467,14 +483,14 @@ html {
 
 .hero-choice strong {
   margin-top: 0.4rem;
-  color: #4c7044;
+  color: #3d322c;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(1.25rem, 2vw, 1.55rem);
   font-weight: 400;
 }
 
 .hero-choice > span:nth-child(3) {
-  color: #536052;
+  color: #5c5047;
   font-size: 0.85rem;
   line-height: 1.4;
 }
@@ -483,17 +499,18 @@ html {
   position: absolute;
   top: 1rem;
   right: 1rem;
-  color: #4c7044;
+  color: #71513c;
 }
 
 .hero-choice--homeopathy .hero-choice-arrow {
-  color: #795827;
+  color: #71513c;
 }
 
 /* Appointment card: clearly separated from the introduction. */
 .hero-contact {
   padding-block: 2.5rem;
-  background: #f8efd9;
+  border-top: 1px solid #c8d4be;
+  background: #fbf9f3;
 }
 
 .appointment-card {
@@ -552,9 +569,15 @@ html {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  /* Keep the armchair and side table in view when the image is cropped. */
+  object-position: 72% 55%;
 }
 
+@media (min-width: 851px) and (max-width: 1100px) {
+  .hero-image {
+    object-position: 85% 55%;
+  }
+}
 /* Stack text and image on smaller screens. */
 @media (max-width: 850px) {
   .hero-grid {
@@ -569,6 +592,9 @@ html {
   .hero-image-wrap {
     height: 320px;
     min-height: 0;
+  }
+  .hero-image {
+    object-position: 65% 60%;
   }
   .appointment-card {
     grid-template-columns: 1fr;
@@ -596,7 +622,7 @@ html {
 }
 /* The practice introduction and its illustrative photograph */
 .dermatology {
-  background: #e3eddf;
+  background: #eef4e8;
 }
 
 .dermatology-intro {
@@ -616,6 +642,8 @@ html {
 .dermatology-intro .section-photo {
   height: 250px;
   aspect-ratio: auto;
+  /* The dermatoscope sits below the centre of the photograph. */
+  object-position: 55% 66%;
 }
 
 .approach-copy {
@@ -625,11 +653,13 @@ html {
 
 .section-photo-wrap {
   overflow: hidden;
-  background: #fbf7ed;
+  background: #f4f7ee;
 }
 
 .section-photo {
   width: 100%;
+  /* Override the HTML height so the full photograph keeps its proportions. */
+  height: auto;
   aspect-ratio: 3/2;
   object-fit: cover;
   transition: transform 700ms ease;
@@ -644,7 +674,7 @@ html {
   max-width: 620px;
   margin-top: 1.5rem;
   padding-top: 1.5rem;
-  border-top: 3px solid #4c7044;
+  border-top: 3px solid #56754a;
 }
 
 .section-heading h3 {
@@ -662,8 +692,8 @@ html {
 
 .service {
   padding: 1.15rem 1.3rem;
-  border: 1px solid #d8decf;
-  border-top: 3px solid #4c7044;
+  border: 1px solid #d8e2d0;
+  border-top: 3px solid #56754a;
   background: #fffdf7;
 }
 
@@ -712,7 +742,7 @@ html {
     aspect-ratio: auto;
   }
 }
-/* Warm sunlight separates this section from the sage dermatology area. */
+/* Original warm sunlight colour for the homeopathy section. */
 .homeopathy {
   border-block: 1px solid #dec897;
   background: #f4e8cc;
@@ -720,13 +750,19 @@ html {
 
 .homeopathy-grid {
   display: grid;
-  grid-template-columns: 0.7fr 1.3fr;
-  gap: clamp(2rem, 9vw, 8rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: clamp(2rem, 5vw, 5rem);
 }
 
 .homeopathy-photo-wrap {
   margin-top: 2rem;
-  border: 6px solid #fffdf7;
+}
+
+.homeopathy-photo-wrap .section-photo {
+  /* A taller photograph fills the one-third column without stretching. */
+  height: auto;
+  aspect-ratio: 2/3;
+  object-position: 68% 62%;
 }
 
 .homeopathy-grid > div:last-child {
@@ -744,7 +780,7 @@ html {
 
 .homeopathy-copy > h3 {
   margin: 2.3rem 0 1.1rem;
-  color: #3c4d3c;
+  color: #405a3e;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(1.45rem, 2.4vw, 1.95rem);
   font-weight: 400;
@@ -768,17 +804,23 @@ html {
   margin: 2.3rem 0;
   padding: 0.55rem 0 0.55rem 1.3rem;
   border-left: 4px solid #c99d4e;
-  color: #3c4d3c;
+  color: #405a3e;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.3rem;
   font-style: italic;
   line-height: 1.45;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .homeopathy-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
+  }
+  .homeopathy-photo-wrap {
+    max-width: 560px;
+  }
+  .homeopathy-photo-wrap .section-photo {
+    aspect-ratio: 3/2;
   }
 }
 @media (max-width: 580px) {
@@ -790,51 +832,54 @@ html {
     height: 200px;
   }
 }
-/* Professional biography and initials panel */
+/* Professional biography and an illustrative study photograph. */
 .about-grid {
   display: grid;
-  grid-template-columns: 0.65fr 1.35fr;
-  gap: clamp(2rem, 8vw, 7rem);
-  align-items: center;
+  width: 100%;
+  margin-inline: auto;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  grid-template-areas: "copy photo";
+  align-items: start;
+  gap: clamp(2rem, 6vw, 5rem);
 }
 
-.about-panel {
-  display: flex;
-  min-height: 420px;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 2rem;
-  background: #4c7044;
-  color: #fffdf7;
-  border-bottom: 7px solid #c99d4e;
+.about-photo-wrap {
+  grid-area: photo;
+  position: sticky;
+  top: 8.5rem;
+  margin: 0;
 }
 
-.about-initial {
-  align-self: center;
-  margin: auto;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(5rem, 9vw, 8rem);
-  letter-spacing: -0.08em;
-  line-height: 0.8;
-  opacity: 0.75;
-}
-
-.about-panel-label {
-  font-size: 0.8rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+.about-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  object-position: 50% 60%;
 }
 
 .about-copy {
+  grid-area: copy;
   max-width: 720px;
 }
 
-.qualifications {
-  margin-top: 2.5rem;
+.about-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: start;
+  gap: clamp(2rem, 6vw, 5rem);
+  margin-top: clamp(2.5rem, 5vw, 4rem);
 }
 
-.qualifications > h3 {
-  margin-bottom: 1.3rem;
+.qualifications,
+.memberships {
+  margin-top: 0;
+}
+
+.qualifications > h3,
+.memberships > h3 {
+  margin-bottom: 1rem;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.6rem;
   font-weight: 400;
@@ -846,9 +891,74 @@ html {
   list-style: none;
 }
 
-.education-item {
+.education-group {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: start;
   padding: 0.95rem 0;
-  border-top: 1px solid #d8decf;
+  border-top: 1px solid #d8e2d0;
+}
+
+.education-location {
+  color: #2e3a31;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.education-item + .education-item {
+  margin-top: 1rem;
+}
+
+.education-item h4 {
+  margin: 0 0 0.3rem;
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.education-item p {
+  margin-bottom: 0;
+  color: #536052;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.membership-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.membership-item {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.65rem 0;
+  border-top: 1px solid #d8e2d0;
+}
+
+.membership-code {
+  color: #41643f;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.membership-name {
+  color: #2e3a31;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.membership-name small {
+  display: block;
+  margin-top: 0.25rem;
+  color: #536052;
+  font-size: 0.85rem;
 }
 
 .about-copy > p:not(.eyebrow) {
@@ -859,24 +969,37 @@ html {
   line-height: 1.75;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .about-grid {
     grid-template-columns: 1fr;
+    grid-template-areas: "photo" "copy";
+    max-width: 720px;
   }
-  .about-panel {
-    min-height: 180px;
+  .about-photo-wrap {
+    position: static;
+  }
+  .about-photo {
+    aspect-ratio: 3/2;
+    object-position: 50% 45%;
+  }
+  .about-details {
+    grid-template-columns: 1fr;
+    max-width: 720px;
+    gap: 2.25rem;
+    margin-inline: auto;
   }
 }
-@media (max-width: 520px) {
-  .about-panel {
-    display: none;
+@media (max-width: 580px) {
+  .education-group {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
   }
 }
 /* Footer and small-screen layout */
 .site-footer {
   padding-block: 2rem;
-  color: #fffdf7;
-  background: #3c4d3c;
+  color: #405a3e;
+  background: #dce8d3;
 }
 
 .footer-inner {

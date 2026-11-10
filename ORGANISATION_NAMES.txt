@@ -1,0 +1,30 @@
+Organisation names checked against the organisations' own websites on 2 November 2026.
+The membership affiliations were supplied by the website owner; this research checks names only.
+
+ECH: European Committee for Homeopathy
+https://homeopathyeurope.org/
+
+MDT: Magyar Dermatológiai Társulat
+https://derma.hu/upload/dermatologia/intro/index.html
+
+STI: Magyar STI Társaság
+Formerly Magyar STD Társaság; the society states that it has used the STI name since 2013.
+https://www.stdtarsasag.hu/hu/sti-tarsasag
+
+MHOE: Magyar Homeopata Orvosi Egyesület
+https://homeopata.hu/hu/oldal/egyesulet
+
+MIHE: Magyar Integratív Homeopátiás Egyesület
+https://mihe.hu/bemutatkozas/
+
+Localised display labels added 10 November 2026. Original abbreviations are retained.
+HU ECH: Európai Homeopátiás Bizottság
+https://homeopata.hu/hu/content/homeopatias-orvosok
+EN MDT: Hungarian Dermatological Society
+https://www.derma.hu/tarsasag/dermatologia/upload/dermatologia/document/mdt_kozgyules_meghivo_2023.04.14._honlapra.pdf?web_id=
+EN STI: Hungarian STI Society (formerly Hungarian STD Society)
+https://www.stdtarsasag.hu/files/alapszabalyzat-sti-alairt.pdf
+EN MHOE: Hungarian Homeopathic Medical Association
+https://homeopathyeurope.org/regulatory-status/hungary/
+EN MIHE: Hungarian Integrative Homeopathic Association (descriptive English translation of the Hungarian name; no official English name found in the source)
+https://mihe.hu/bemutatkozas/

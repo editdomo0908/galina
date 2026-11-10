@@ -68,8 +68,9 @@ html {
   gap: clamp(0.7rem, 1.5vw, 1.8rem);
 }
 .site-nav a {
+  color: v.$forest;
   font-size: 0.94rem;
-  font-weight: 600;
+  font-weight: 500;
   text-decoration: none;
 }
 .site-nav a:hover {
@@ -78,8 +79,19 @@ html {
 }
 .site-nav .nav-contact {
   padding: 0.65rem 1rem;
-  border: 1px solid v.$leaf;
+  border: 1px solid v.$forest;
   border-radius: 4px;
+  color: v.$white;
+  background: v.$forest;
+  font-weight: 600;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+.site-nav .nav-contact:hover {
+  border-color: #334b32;
+  background: #334b32;
+  text-decoration: none;
 }
 
 /* The button is hidden when the full navigation fits */

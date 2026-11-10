@@ -1,44 +1,47 @@
 @use "variables" as v;
 
-/* Professional biography and initials panel */
+/* Professional biography and an illustrative study photograph. */
 .about-grid {
   display: grid;
-  grid-template-columns: 0.65fr 1.35fr;
-  gap: clamp(2rem, 8vw, 7rem);
-  align-items: center;
+  width: 100%;
+  margin-inline: auto;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  grid-template-areas: "copy photo";
+  align-items: start;
+  gap: clamp(2rem, 6vw, 5rem);
 }
-.about-panel {
-  display: flex;
-  min-height: 420px;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 2rem;
-  background: v.$leaf;
-  color: v.$white;
-  border-bottom: 7px solid v.$gold;
+.about-photo-wrap {
+  grid-area: photo;
+  position: sticky;
+  top: 8.5rem;
+  margin: 0;
 }
-.about-initial {
-  align-self: center;
-  margin: auto;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(5rem, 9vw, 8rem);
-  letter-spacing: -0.08em;
-  line-height: 0.8;
-  opacity: 0.75;
-}
-.about-panel-label {
-  font-size: 0.8rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+.about-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 60%;
 }
 .about-copy {
+  grid-area: copy;
   max-width: 720px;
 }
-.qualifications {
-  margin-top: 2.5rem;
+.about-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: start;
+  gap: clamp(2rem, 6vw, 5rem);
+  margin-top: clamp(2.5rem, 5vw, 4rem);
 }
-.qualifications > h3 {
-  margin-bottom: 1.3rem;
+.qualifications,
+.memberships {
+  margin-top: 0;
+}
+.qualifications > h3,
+.memberships > h3 {
+  margin-bottom: 1rem;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.6rem;
   font-weight: 400;
@@ -48,9 +51,65 @@
   padding: 0;
   list-style: none;
 }
-.education-item {
+.education-group {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: start;
   padding: 0.95rem 0;
   border-top: 1px solid v.$line;
+}
+.education-location {
+  color: v.$ink;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.education-item + .education-item {
+  margin-top: 1rem;
+}
+.education-item h4 {
+  margin: 0 0 0.3rem;
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.education-item p {
+  margin-bottom: 0;
+  color: v.$muted;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.membership-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.membership-item {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.65rem 0;
+  border-top: 1px solid v.$line;
+}
+.membership-code {
+  color: v.$accent;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.membership-name {
+  color: v.$ink;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.membership-name small {
+  display: block;
+  margin-top: 0.25rem;
+  color: v.$muted;
+  font-size: 0.85rem;
 }
 .about-copy > p:not(.eyebrow) {
   color: v.$muted;
@@ -58,16 +117,29 @@
 .about-copy > p {
   line-height: 1.75;
 }
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .about-grid {
     grid-template-columns: 1fr;
+    grid-template-areas: "photo" "copy";
+    max-width: 720px;
   }
-  .about-panel {
-    min-height: 180px;
+  .about-photo-wrap {
+    position: static;
+  }
+  .about-photo {
+    aspect-ratio: 3 / 2;
+    object-position: 50% 45%;
+  }
+  .about-details {
+    grid-template-columns: 1fr;
+    max-width: 720px;
+    gap: 2.25rem;
+    margin-inline: auto;
   }
 }
-@media (max-width: 520px) {
-  .about-panel {
-    display: none;
+@media (max-width: 580px) {
+  .education-group {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
   }
 }

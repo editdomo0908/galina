@@ -1,8 +1,12 @@
 @use "variables" as v;
 
+$hero-ink: #3d322c;
+$hero-accent: #71513c;
+$hero-muted: #5c5047;
+
 /* Introduction and sunlit garden photograph on the right. */
 .hero {
-  background: v.$forest;
+  background: v.$sage-background;
 }
 .hero-grid {
   display: grid;
@@ -19,18 +23,18 @@
   padding: 3rem 3rem 3rem 1.25rem;
 }
 .hero-copy .eyebrow {
-  color: v.$gold-bright;
+  color: $hero-accent;
 }
 .hero h1 {
   max-width: 670px;
   margin: 1rem 0;
-  color: v.$white;
+  color: $hero-ink;
   font-size: clamp(3rem, 3vw, 3rem);
   overflow-wrap: break-word;
 }
 .hero-intro {
   max-width: 540px;
-  color: #e4ede0;
+  color: $hero-ink;
   font-size: 1.12rem;
   line-height: 1.7;
 }
@@ -39,7 +43,7 @@
   margin: 1.5rem 0 0;
   padding-left: 1.15rem;
   border-left: 3px solid v.$gold-bright;
-  color: #f6e4bd;
+  color: $hero-accent;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.35rem;
   font-style: italic;
@@ -79,7 +83,7 @@
   background: v.$gold-light;
 }
 .hero-choice-label {
-  color: v.$accent;
+  color: $hero-accent;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -87,13 +91,13 @@
 }
 .hero-choice strong {
   margin-top: 0.4rem;
-  color: v.$leaf;
+  color: $hero-ink;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(1.25rem, 2vw, 1.55rem);
   font-weight: 400;
 }
 .hero-choice > span:nth-child(3) {
-  color: v.$muted;
+  color: $hero-muted;
   font-size: 0.85rem;
   line-height: 1.4;
 }
@@ -101,16 +105,17 @@
   position: absolute;
   top: 1rem;
   right: 1rem;
-  color: v.$leaf;
+  color: $hero-accent;
 }
 .hero-choice--homeopathy .hero-choice-arrow {
-  color: #795827;
+  color: $hero-accent;
 }
 
 /* Appointment card: clearly separated from the introduction. */
 .hero-contact {
   padding-block: 2.5rem;
-  background: v.$sand;
+  border-top: 1px solid #c8d4be;
+  background: #fbf9f3;
 }
 .appointment-card {
   display: grid;
@@ -159,7 +164,14 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  /* Keep the armchair and side table in view when the image is cropped. */
+  object-position: 72% 55%;
+}
+
+@media (min-width: 851px) and (max-width: 1100px) {
+  .hero-image {
+    object-position: 85% 55%;
+  }
 }
 
 /* Stack text and image on smaller screens. */
@@ -176,6 +188,9 @@
   .hero-image-wrap {
     height: 320px;
     min-height: 0;
+  }
+  .hero-image {
+    object-position: 65% 60%;
   }
   .appointment-card {
     grid-template-columns: 1fr;

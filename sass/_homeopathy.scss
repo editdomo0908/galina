@@ -1,18 +1,23 @@
 @use "variables" as v;
 
-/* Warm sunlight separates this section from the sage dermatology area. */
+/* Original warm sunlight colour for the homeopathy section. */
 .homeopathy {
   border-block: 1px solid #dec897;
   background: v.$homeopathy-bg;
 }
 .homeopathy-grid {
   display: grid;
-  grid-template-columns: 0.7fr 1.3fr;
-  gap: clamp(2rem, 9vw, 8rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: clamp(2rem, 5vw, 5rem);
 }
 .homeopathy-photo-wrap {
   margin-top: 2rem;
-  border: 6px solid v.$white;
+}
+.homeopathy-photo-wrap .section-photo {
+  /* A taller photograph fills the one-third column without stretching. */
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-position: 68% 62%;
 }
 .homeopathy-grid > div:last-child {
   color: v.$muted;
@@ -53,10 +58,16 @@
   font-style: italic;
   line-height: 1.45;
 }
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .homeopathy-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
+  }
+  .homeopathy-photo-wrap {
+    max-width: 560px;
+  }
+  .homeopathy-photo-wrap .section-photo {
+    aspect-ratio: 3 / 2;
   }
 }
 @media (max-width: 580px) {

@@ -1,0 +1,8 @@
+Biography image
+Asset: assets/images/biography-study-natural.png
+Generated and edited using built-in image generation.
+The website hero was supplied as the visual reference for the books, bouquet, lighting and colour.
+This is an illustrative study scene, not a photograph of the doctor's own room.
+
+Final editing prompt:
+Edit Image 1 (the biography desk image). Image 2 is the exact style reference from the website hero; do not edit Image 2. Replace Image 1's plain linen books with a stack of three closed vintage hardback books matching the hero bookshelf: textured deep teal, warm russet and ochre covers, subtly aged cream page edges and fine gold bands on the spines, no readable titles. Replace the white hydrangea with the same loose garden bouquet as the hero: white daisies with yellow centres, a peach rose, a coral-pink dahlia, little yellow blooms and leafy stems in a rounded speckled ivory ceramic vase. Match the hero's rich colour, crisp photographic detail and warm dappled sunlight. Keep the wooden desk, reading glasses, softly focused wood bookcase and portrait composition. Make the bouquet and stacked books clearly visible within a 4:5 crop. All books closed. No anatomy, body interiors, medical diagrams, people, labels or watermarks.
