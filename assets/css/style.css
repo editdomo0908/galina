@@ -389,7 +389,7 @@ html {
 }
 /* Introduction and sunlit garden photograph on the right. */
 .hero {
-  background: #dce8d3;
+  background: #c7deb7;
 }
 
 .hero-grid {
@@ -622,7 +622,7 @@ html {
 }
 /* The practice introduction and its illustrative photograph */
 .dermatology {
-  background: #eef4e8;
+  background: #e0efd2;
 }
 
 .dermatology-intro {
@@ -913,8 +913,8 @@ html {
 
 .education-item h4 {
   margin: 0 0 0.3rem;
-  font-size: 1.06rem;
-  font-weight: 600;
+  font-size: 0.95rem;
+  font-weight: 550;
   line-height: 1.4;
 }
 
@@ -999,7 +999,7 @@ html {
 .site-footer {
   padding-block: 2rem;
   color: #405a3e;
-  background: #dce8d3;
+  background: #c7deb7;
 }
 
 .footer-inner {
